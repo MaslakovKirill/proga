@@ -2,7 +2,6 @@
 #include <vector>
 #include <unordered_map>
 #include <cmath>
-#include <algorithm>
 using namespace std;
 
 class Point{
@@ -11,7 +10,7 @@ class Point{
 };
 class Grid{
     double dx,dy;
-    unordered_map<long long int, std::vector<Point>> cells;
+    unordered_map<long long int, vector<Point>> cells;
     
     long long int MakeHash(int i,int j) {
         return ((long long)i << 32) | (unsigned int)j;
